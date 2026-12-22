@@ -1,0 +1,53 @@
+name: Bug Report / 问题反馈
+description: Report a crash, visual glitch, or gameplay bug / 报告崩溃、显示异常或玩法 Bug
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please fill in the fields below so we can reproduce and fix it quickly.
+        感谢反馈！请填写以下信息以便我们快速定位问题。
+
+  - type: dropdown
+    id: mod_module
+    attributes:
+      label: Affected Mod / 涉及模组
+      options:
+        - Eidos Dish
+        - Eidos Core (Journal / Library)
+        - Both / 两者都有
+    validations:
+      required: true
+
+  - type: input
+    id: versions
+    attributes:
+      label: Mod & NeoForge Versions / 模组与 NeoForge 版本
+      placeholder: "e.g. MC 1.21.1 | NeoForge 21.1.x | Eidos Core 1.0.0 | Eidos Dish 1.0.0"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened? / 问题描述与复现步骤
+      placeholder: "1. Place ...\n2. Right-click with ...\n3. Expected X, but Y happened."
+    validations:
+      required: true
+
+  - type: input
+    id: logs
+    attributes:
+      label: Log or Crash Report Link / 日志链接 (mclo.gs)
+      description: Upload logs/latest.log or crash-report to https://mclo.gs/ and paste the URL here.
+      placeholder: "https://mclo.gs/..."
+    validations:
+      required: false
+
+  - type: textarea
+    id: modlist
+    attributes:
+      label: Other Relevant Mods / 相关联动或冲突模组（选填）
+      placeholder: "e.g. Farmer's Delight, Sodium, Iris, JEI..."
+    validations:
+      required: false
