@@ -1,0 +1,23 @@
+name: Suggestion & Compatibility / 功能建议与兼容请求
+description: Suggest a new dish, feature, or mod compatibility / 提出新菜品、功能或模组联动建议
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category / 类型
+      options:
+        - New Dish / Recipe (新菜品/配方)
+        - Journal / UI Improvement (手账/界面改进)
+        - Mod Compatibility (模组兼容适配)
+        - Localization Fix (翻译润色)
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Details / 具体想法
+      placeholder: "Describe your idea or the mod you want us to support..."
+    validations:
+      required: true
